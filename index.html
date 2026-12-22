@@ -3,13 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090b1a" />
+    <meta name="theme-color" content="#14102e" />
     <meta name="description" content="FlowReel — 一个账号，调度你的全部视频模型。多通道账号池、文生视频、图生视频、首尾帧与分镜合片的一站式 AI 视频创作平台。" />
     <title>FlowReel · AI 视频创作与模型调度台</title>
-    <script type="module" crossorigin src="./assets/index--jpKuI-r.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DDHDhABi.css">
+    <script type="module" crossorigin src="./assets/index-BY0jvLwE.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-IAhIaH6L.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-icons-0cO6iQhE.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-l4Cq7O_V.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- 首屏骨架：JS 下载/解析期间即时反馈，React 挂载后自动替换 -->
+      <div class="fr-boot" role="status" aria-label="FlowReel 正在打开">
+        <div class="fr-boot-logo">Flow<span>Reel</span></div>
+        <div class="fr-boot-bar"><i></i></div>
+        <p>正在打开你的创作工作台…</p>
+      </div>
+      <style>
+        body{margin:0;background:radial-gradient(900px 520px at 15% -10%,rgba(167,139,250,.28),transparent 60%),radial-gradient(800px 480px at 95% 0%,rgba(34,211,238,.18),transparent 58%),#0d0a24;color:#f3f1ff;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+        .fr-boot{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:16px}
+        .fr-boot-logo{font-size:34px;font-weight:800;letter-spacing:-.03em}
+        .fr-boot-logo span{background:linear-gradient(90deg,#a78bfa,#f472b6,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+        .fr-boot-bar{width:220px;height:8px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+        .fr-boot-bar i{display:block;height:100%;width:45%;border-radius:99px;background:linear-gradient(90deg,#8b5cf6,#ec4899,#22d3ee);animation:fr-boot-slide 1.1s ease-in-out infinite alternate}
+        .fr-boot p{margin:0;color:#b9b4d9;font-size:13px}
+        @keyframes fr-boot-slide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+        @media (prefers-reduced-motion:reduce){.fr-boot-bar i{animation:none;width:100%}}
+      </style>
+    </div>
   </body>
 </html>
