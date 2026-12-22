@@ -9,7 +9,7 @@ Demo login: demo@flowreel.local / Demo@2026
 ## 无限画布 + AI 助手（静态演示站）
 
 - 无限画布：多画板、节点、连线（文本/图片参考图/生成/视频节点）在浏览器内可用，画板数据存本机浏览器 localStorage，可导出/导入画板 JSON 备份迁移。左下角有可折叠小地图 minimap（全部节点+视口框，点按/拖动跳转）；节点拖拽/平移/滚轮缩放走 transform + rAF 节流，滚轮以光标为中心缩放，连线跟随。
-- AI 助手：浏览器直连 OpenAI 兼容接口（`POST {baseURL}/chat/completions`）。在画布「AI 助手 → 配置」或「AI 助手」页填 baseURL / model / Key（预设 DeepSeek 只填地址和模型名，也可自定义任意 OpenAI 兼容接口；「Muse 本地」预设所有用户可用，填你自己的 Key（不共享部署者的 Key；其他本机/内网地址仍拦截））；配置与 Key 只存本机浏览器 localStorage，不上传任何服务器。支持多轮对话（带最近 20 轮上下文）、流式输出（接口不支持 SSE 时自动降级为打字效果）、对话历史存本机浏览器 localStorage（刷新不丢，面板内可一键清空；主面板与画布助手各存一份）。「Muse 本地」为 `http://127.0.0.1:18610/v1`，需本机先跑 muse2api；https 页面直连本机 http 接口可能被浏览器拦截，届时请用本地版。
+- AI 助手：浏览器直连 OpenAI 兼容接口（`POST {baseURL}/chat/completions`）。在画布「AI 助手 → 配置」或「AI 助手」页填 baseURL / model / Key（预设 DeepSeek 只填地址和模型名，也可自定义任意 OpenAI 兼容接口；「Muse 本地」预设所有用户可用，填你自己的 Key（生图模型 `muse-image`，旧配置误填 `muse` 自动纠正；不共享部署者的 Key；其他本机/内网地址仍拦截））；配置与 Key 只存本机浏览器 localStorage，不上传任何服务器。支持多轮对话（带最近 20 轮上下文）、流式输出（接口不支持 SSE 时自动降级为打字效果）、对话历史存本机浏览器 localStorage（刷新不丢，面板内可一键清空；主面板与画布助手各存一份）。「Muse 本地」为 `http://127.0.0.1:18610/v1`，需本机先跑 muse2api；https 页面直连本机 http 接口可能被浏览器拦截，届时请用本地版。
 - 生成/合成视频：演示站是静态站、无后端，不假装生成——画布里点「生成视频/合成视频」会明确提示需本地版 FlowReel（本地后端 + 账号池调度）。
 
 ## BYOK：只提供工具，不提供模型额度
