@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "builtAt": "2026-12-28T07:13:35.583674Z",
+  "assets": [
+    "assets/index-mKZ4eVwe.js",
+    "assets/index-DN_qFSoo.css"
+  ],
+  "features": [
+    "生成视频",
+    "生成图片",
+    "提交前预检",
+    "示例提示词一键填入",
+    "无限画布",
+    "剪辑视频",
+    "AI 助手"
+  ]
+}
